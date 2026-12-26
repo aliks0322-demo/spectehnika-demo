@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow" data-publish>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{компания}} - эвакуатор с манипулятором и экскаватор-погрузчик в {{город}}</title>
+<meta name="description" content="{{компания}} в {{город}}: эвакуатор с манипулятором и экскаватор-погрузчик с оператором. Поднимем и вывезем машину, выкопаем траншею, расчистим и подготовим участок. Позвоните - назовём цену и время подачи до выезда.">
+<meta name="theme-color" content="#0c0d0f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="{{компания}}">
+<meta property="og:title" content="Эвакуатор с манипулятором и экскаватор-погрузчик в {{город}}">
+<meta property="og:description" content="Поднимем и вывезем машину, выкопаем траншею, расчистим участок. Позвоните - назовём цену и время подачи до выезда.">
+<meta property="og:url" content="{{ссылка-сайта}}">
+<meta property="og:image" content="{{ссылка-сайта}}/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/hero-m.webp" media="(max-width: 860px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/hero.webp" media="(min-width: 861px)" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f5b82e'/%3E%3Cpath d='M9 22h14M11.5 22l1.8-7h5.4l1.8 7' fill='none' stroke='%23141006' stroke-width='2.3' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='11.2' r='3' fill='%23141006'/%3E%3Cpath d='M8.8 10.6 6.5 8.8M23.2 10.6l2.3-1.8M16 5.2V2.8' stroke='%23141006' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="vibe.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"{{компания}}","description":"Эвакуатор с манипулятором и экскаватор-погрузчик с оператором: эвакуация авто, подъём и перевозка техники, земляные работы, погрузка и вывоз мусора.","telephone":"{{телефон}}","url":"{{ссылка-сайта}}","image":"{{ссылка-сайта}}/assets/og.jpg","address":{"@type":"PostalAddress","streetAddress":"{{адрес}}","addressLocality":"{{город}}"},"areaServed":"{{город}}","openingHours":"{{часы}}"}
+</script>
+<style>
+/* ============ Токены: мир «Ноктюрн» - ночная смена, янтарные огни, мокрый асфальт ============ */
+.v-page {
+  --v-canvas: #0c0d0f; --v-surface: #15171a; --v-ink: #f3eee4; --v-ink-soft: #a8a299;
+  --v-accent: #f5b82e; --v-accent-ink: #141006;
+  --sp-amber: #f5b82e; --sp-amber-2: #ffd469; --sp-amber-ink: #141006;
+  --sp-line: rgba(243, 238, 228, .13); --sp-line-2: rgba(243, 238, 228, .24);
+  --sp-blue: #16222f;
+  --v-radius: 20px;
+  background: #0c0d0f;
+}
+body { background: #0c0d0f; }
+html.sp-lock, html.sp-lock body { overflow: hidden; }
+.v-page img { background: #15171a; }
+
+/* янтарный маячок - фирменный знак страницы */
+.sp-beacon { width: 46px; height: 46px; border-radius: 50%; position: relative; flex: none; overflow: hidden;
+  background: radial-gradient(circle at 35% 30%, #fff6d8, #ffd469 34%, #f5a623 62%, #8a5306 100%);
+  box-shadow: 0 0 0 6px rgba(245, 184, 46, .15), 0 0 34px 6px rgba(245, 184, 46, .48);
+  animation: sp-glow 2.8s ease-in-out infinite; }
+.sp-beacon::before { content: ""; position: absolute; inset: -40%; mix-blend-mode: screen;
+  background: conic-gradient(from 0deg, transparent 0 52%, rgba(255, 255, 255, .9) 70%, transparent 86%);
+  animation: sp-sweep 2.8s linear infinite; }
+.sp-beacon::after { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 -8px 14px rgba(90, 50, 0, .55); }
+@keyframes sp-sweep { to { transform: rotate(360deg); } }
+@keyframes sp-glow { 50% { box-shadow: 0 0 0 12px rgba(245, 184, 46, .06), 0 0 52px 12px rgba(245, 184, 46, .66); } }
+.sp-dot { display: inline-block; width: .56em; height: .56em; border-radius: 50%; flex: none; background: var(--sp-amber);
+  box-shadow: 0 0 0 .28em rgba(245, 184, 46, .16), 0 0 16px rgba(245, 184, 46, .75); }
+.sp-label { display: inline-flex; align-items: center; gap: .75em; color: var(--sp-amber-2); font-weight: 700; font-size: var(--v-t-xs); letter-spacing: .1em; text-transform: uppercase; }
+
+/* ============ Шапка ============ */
+.sp-bar { position: fixed; inset: 0 0 auto 0; z-index: 60; display: flex; align-items: center; gap: var(--v-4);
+  padding: .8rem var(--v-gutter); transition: background-color .3s var(--v-ease-out), box-shadow .3s var(--v-ease-out);
+  background: linear-gradient(to bottom, rgb(8 9 11 / .72), rgb(8 9 11 / 0)); }
+.sp-bar.is-scrolled { background: rgb(12 13 15 / .93); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 10px 30px rgb(0 0 0 / .35); }
+.sp-mark { display: inline-flex; align-items: center; gap: .55em; color: var(--v-ink); text-decoration: none; font-family: var(--v-font-display); font-weight: 600; font-size: .9rem; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+.sp-mark__ico { width: 2rem; height: 2rem; flex: none; }
+.sp-nav { display: flex; align-items: center; gap: clamp(.9rem, 1.7vw, 1.75rem); margin-left: auto; }
+.sp-nav a { color: var(--v-ink); text-decoration: none; font-size: .85rem; font-weight: 600; opacity: .8; padding: .55em 0; white-space: nowrap; transition: opacity .16s, color .16s; }
+@media (hover: hover) and (pointer: fine) { .sp-nav a:hover { opacity: 1; color: var(--sp-amber-2); } }
+.sp-bar__right { display: flex; align-items: center; gap: .55rem; margin-left: auto; }
+.sp-nav + .sp-bar__right { margin-left: 0; }
+.sp-bar__call { padding: .72em 1.15em; font-size: .84rem; gap: .5em; }
+.sp-bar__call svg, .sp-sticky svg { width: 1.1em; height: 1.1em; flex: none; }
+.sp-burger { display: none; width: 44px; height: 44px; padding: 0; border: 1px solid var(--sp-line-2); border-radius: 999px; background: rgb(243 238 228 / .06); color: var(--v-ink); align-items: center; justify-content: center; flex-direction: column; gap: 5px; flex: none; }
+.sp-burger span { display: block; width: 18px; height: 2px; background: var(--v-ink); border-radius: 2px; transition: transform .2s var(--v-ease-out), opacity .2s; }
+.sp-burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.sp-burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.sp-burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+.sp-menu { display: none; position: absolute; left: 0; right: 0; top: 100%; padding: .4rem var(--v-gutter) calc(1.2rem + env(safe-area-inset-bottom)); background: rgb(12 13 15 / .98); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 24px 54px rgb(0 0 0 / .5); border-top: 1px solid var(--sp-line); max-height: calc(100svh - 4.5rem); overflow-y: auto; }
+.sp-menu.is-open { display: grid; gap: .1rem; }
+.sp-menu a.sp-menu__link { color: var(--v-ink); text-decoration: none; font-family: var(--v-font-display); font-weight: 500; font-size: 1.05rem; letter-spacing: -.01em; padding: .72rem 0; display: flex; align-items: center; gap: .8rem; border-bottom: 1px solid var(--sp-line); }
+.sp-menu a.sp-menu__link::before { content: ""; width: .5rem; height: .5rem; border-radius: 50%; flex: none; background: var(--sp-amber); }
+.sp-menu__tel { color: var(--v-ink); text-decoration: none; font-weight: 700; font-size: 1.05rem; padding: 1rem 0 .2rem; }
+.sp-menu__hours { color: var(--v-ink-soft); font-size: .86rem; }
+@media (max-width: 1180px) { .sp-nav { display: none; } .sp-burger { display: inline-flex; } }
+@media (max-width: 860px) {
+  .sp-bar { padding: .65rem var(--v-gutter); }
+  .sp-mark { font-size: .78rem; gap: .45em; }
+  .sp-mark__ico { width: 1.7rem; height: 1.7rem; }
+  .sp-bar__call { padding: .68em .95em; font-size: .8rem; }
+}
+@media (max-width: 380px) { .sp-bar__call span { display: none; } .sp-bar__call { padding: .7em .8em; } .sp-mark { font-size: .72rem; } }
+@media (min-width: 1181px) { .sp-menu { display: none !important; } }
+
+/* ============ 1 · Обложка ============ */
+.sp-hero__back { inset: -8px 0; }
+.sp-hero__back img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; }
+.sp-hero__shade { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: linear-gradient(to top, rgb(8 9 11 / .96) 0%, rgb(8 9 11 / .7) 34%, rgb(8 9 11 / .16) 64%, rgb(8 9 11 / .3) 100%),
+              linear-gradient(to right, rgb(8 9 11 / .88) 0%, rgb(8 9 11 / .48) 40%, transparent 68%); }
+.sp-hero__copy { bottom: clamp(3.75rem, 9vh, 5.75rem); max-width: min(47rem, 92vw); }
+.sp-hero__copy h1 { margin-top: .95rem; max-width: 14ch; color: var(--v-ink); font-size: clamp(2.05rem, 1.35rem + 3.6vw, 4.35rem); line-height: 1.02; }
+.sp-hero__copy .v-lede { margin-top: 1.25rem; max-width: 43ch; color: rgb(243 238 228 / .92); font-size: clamp(1.05rem, .95rem + .5vw, 1.32rem); }
+.sp-hero__pluses { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, max-content); gap: .5rem 2rem; font-size: .93rem; font-weight: 600; color: var(--v-ink); }
+.sp-hero__pluses li { display: flex; align-items: baseline; gap: .65em; }
+.sp-hero__pluses li::before { content: ""; flex: none; width: .46em; height: .46em; border-radius: 50%; background: var(--sp-amber); transform: translateY(-.08em); box-shadow: 0 0 10px rgba(245, 184, 46, .8); }
+.sp-hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.5rem; margin-top: 1.7rem; }
+.sp-hero__cta .v-btn { padding: 1.05em 1.9em; font-size: 1rem; }
+.sp-hero__tel { color: var(--v-ink); font-weight: 700; font-size: 1.05rem; text-decoration: underline; text-decoration-color: rgba(245, 184, 46, .65); text-underline-offset: .22em; text-decoration-thickness: 2px; display: inline-flex; align-items: center; min-height: 44px; }
+@media (hover: hover) and (pointer: fine) { .sp-hero__tel:hover { color: var(--sp-amber-2); } }
+.sp-hero__note { position: absolute; z-index: 3; right: var(--v-gutter); top: clamp(5.5rem, 13vh, 7.5rem); display: grid; gap: .3rem; justify-items: end; text-align: right; font-size: .86rem; color: var(--v-ink-soft); }
+.sp-hero__note strong { font-family: var(--v-font-display); font-weight: 500; font-size: 1.02rem; color: var(--v-ink); letter-spacing: -.01em; }
+.sp-hero__note .sp-beacon { margin-bottom: .55rem; }
+.sp-hero__ask { position: absolute; z-index: 3; right: var(--v-gutter); bottom: clamp(3.75rem, 9vh, 5.75rem); max-width: 19.5rem; display: grid; gap: .35rem; padding: 1.15rem 1.3rem; border-radius: 18px;
+  background: rgb(14 16 19 / .78); border: 1px solid rgba(245, 184, 46, .32); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 20px 50px rgb(0 0 0 / .45); font-size: .92rem; color: rgb(243 238 228 / .84); }
+.sp-hero__ask strong { font-family: var(--v-font-display); font-weight: 500; font-size: 1.02rem; line-height: 1.25; color: var(--v-ink); }
+@media (max-width: 1180px) { .sp-hero__ask { display: none; } }
+@media (max-width: 860px) {
+  .sp-hero__back img { object-position: 50% 22%; }
+  .sp-hero__shade { background: linear-gradient(to top, rgb(8 9 11 / .96) 0%, rgb(8 9 11 / .8) 42%, rgb(8 9 11 / .22) 68%, rgb(8 9 11 / .35) 100%); }
+  .sp-hero__copy { bottom: calc(4.6rem + env(safe-area-inset-bottom)); left: var(--v-gutter); right: var(--v-gutter); max-width: none; }
+  .sp-hero__copy h1 { margin-top: .6rem; max-width: none; font-size: clamp(1.85rem, 1.2rem + 3.4vw, 2.6rem); line-height: 1.02; }
+  .sp-hero__copy .v-lede { margin-top: .7rem; font-size: .93rem; line-height: 1.45; max-width: 34ch; }
+  .sp-hero__pluses { grid-template-columns: 1fr; gap: .24rem; margin-top: .85rem; font-size: .84rem; }
+  .sp-hero__cta { margin-top: 1.05rem; gap: .35rem 1rem; }
+  .sp-hero__cta .v-btn { padding: .92em 1.5em; }
+  .sp-hero__tel { font-size: .92rem; min-height: 40px; }
+  .sp-hero__note { display: none; }
+}
+@media (max-width: 400px) and (max-height: 740px) {
+  .sp-hero__pluses { display: none; }
+  .sp-hero__copy h1 { font-size: clamp(1.6rem, 7vw, 2rem); }
+  .sp-hero__copy .v-lede { font-size: .86rem; }
+}
+/* ============ Общие секции-потоки ============ */
+.sp-sec { padding-block: var(--v-section); position: relative; }
+.sp-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 1rem 4rem; align-items: end; margin-bottom: clamp(2rem, 4vw, 3.2rem); }
+.sp-head .sp-label { grid-column: 1 / -1; }
+.sp-head h2 { max-width: 18ch; }
+.sp-head p { color: var(--v-ink-soft); max-width: 44ch; justify-self: end; }
+
+/* ============ 2 · Две машины ============ */
+.sp-machines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.2rem, 2.6vw, 2.2rem); }
+.sp-machine { position: relative; display: flex; flex-direction: column; background: var(--v-surface); border: 1px solid var(--sp-line); border-radius: var(--v-radius); overflow: hidden; }
+.sp-machine__fig { position: relative; aspect-ratio: 16 / 10; overflow: hidden; margin: 0; background: #101214; }
+.sp-machine__fig img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--v-ease-out); }
+.sp-machine:hover .sp-machine__fig img { transform: scale(1.045); }
+.sp-machine__fig::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(21 23 26 / .92), transparent 46%); }
+.sp-machine__num { position: absolute; left: 1.25rem; bottom: .95rem; z-index: 1; font-family: var(--v-font-display); font-weight: 600; font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--sp-amber-2); }
+.sp-machine__body { padding: clamp(1.3rem, 2.4vw, 2rem); display: grid; gap: .75rem; align-content: start; flex: 1; }
+.sp-machine h3 { font-family: var(--v-font-display); font-weight: 600; font-size: clamp(1.35rem, 1rem + 1.1vw, 1.9rem); line-height: 1.1; letter-spacing: -.02em; }
+.sp-machine__lead { color: var(--v-ink-soft); font-size: .97rem; line-height: 1.55; }
+.sp-list { list-style: none; padding: 0; margin: .4rem 0 0; display: grid; gap: .72rem; }
+.sp-list li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .7rem; font-size: .95rem; line-height: 1.5; color: var(--v-ink); }
+.sp-list li::before { content: ""; width: .42rem; height: .42rem; margin-top: .52em; border-radius: 50%; background: var(--sp-amber); box-shadow: 0 0 10px rgba(245, 184, 46, .7); }
+.sp-list b { font-weight: 700; }
+.sp-machine__price { margin-top: auto; padding-top: 1.1rem; border-top: 1px dashed var(--sp-line-2); display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .3rem 1rem; font-size: .9rem; color: var(--v-ink-soft); }
+.sp-machine__price b { color: var(--sp-amber-2); font-weight: 700; }
+
+/* ============ 3-4 · Машинные сцены (pin) ============ */
+.sp-act__bg { inset: -8px 0; }
+.sp-act__bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sp-act__shade { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.sp-evak .sp-act__bg img { object-position: 72% 50%; }
+.sp-evak .sp-act__shade { background: linear-gradient(to right, rgb(8 9 11 / .95) 0%, rgb(8 9 11 / .8) 30%, rgb(8 9 11 / .3) 58%, rgb(8 9 11 / .04) 82%), linear-gradient(to top, rgb(8 9 11 / .86) 0%, transparent 34%); }
+.sp-eksk .sp-act__bg img { object-position: 62% 50%; }
+.sp-eksk .sp-act__shade { background: linear-gradient(to top, rgb(8 9 11 / .96) 0%, rgb(8 9 11 / .72) 34%, rgb(8 9 11 / .12) 66%), linear-gradient(to right, rgb(8 9 11 / .82) 0%, rgb(8 9 11 / .3) 42%, transparent 66%); }
+.sp-act__col { position: absolute; z-index: 3; left: var(--v-gutter); bottom: clamp(4rem, 10vh, 6.5rem); width: min(41rem, 86vw); display: grid; }
+.sp-act__col > * { grid-area: 1 / 1; align-self: end; }
+.sp-act__copy { position: static; max-width: none; display: grid; gap: 1rem; justify-items: start; }
+.sp-act__copy h2 { max-width: 14ch; }
+.sp-act__copy p { color: rgb(243 238 228 / .88); max-width: 44ch; font-size: 1.02rem; line-height: 1.58; }
+.sp-act__aside { display: grid; gap: .8rem; justify-self: start; width: min(30rem, 100%); padding: clamp(1.2rem, 2vw, 1.7rem) clamp(1.3rem, 2.2vw, 1.9rem); border-radius: 20px; background: rgb(12 13 15 / .8); border: 1px solid rgba(245, 184, 46, .3); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 24px 60px rgb(0 0 0 / .4); }
+.sp-act__aside h3 { font-family: var(--v-font-display); font-weight: 600; font-size: clamp(1.15rem, 1rem + .5vw, 1.45rem); line-height: 1.2; letter-spacing: -.02em; }
+.sp-steps-mini { list-style: none; padding: 0; margin: 0; display: grid; gap: .55rem; }
+.sp-steps-mini li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .7rem; font-size: .95rem; line-height: 1.5; color: rgb(243 238 228 / .9); }
+.sp-steps-mini li::before { content: ""; width: .42rem; height: .42rem; margin-top: .52em; border-radius: 50%; background: var(--sp-amber); box-shadow: 0 0 10px rgba(245, 184, 46, .7); }
+.sp-chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.sp-chips li { font-size: .88rem; font-weight: 600; padding: .5em 1em; border-radius: 999px; border: 1px solid rgba(245, 184, 46, .36); background: rgb(14 16 19 / .58); color: var(--v-ink); }
+.sp-act__hint { font-size: .86rem; color: var(--v-ink-soft); }
+@media (prefers-reduced-motion: reduce) { .sp-act__col > * + * { grid-area: auto / 1; } .sp-act__col { gap: 1.2rem; } }
+
+/* ============ 5 · Задачи в кадрах ============ */
+.sp-gal { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(.7rem, 1.4vw, 1.1rem); align-items: start; }
+.sp-gal figure { position: relative; margin: 0; border-radius: var(--v-radius); overflow: hidden; background: #101214; }
+.sp-gal img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 10; transition: transform .9s var(--v-ease-out); }
+.sp-gal figure:hover img { transform: scale(1.04); }
+.sp-gal figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.8rem 1.15rem 1rem; font-size: .92rem; font-weight: 600; line-height: 1.35; color: var(--v-ink); background: linear-gradient(to top, rgb(8 9 11 / .92), transparent); }
+.sp-gal .g1 { grid-column: span 7; }
+.sp-gal .g2 { grid-column: span 5; }
+.sp-gal .g2 img { aspect-ratio: 3 / 4; }
+.sp-gal .g3 { grid-column: 2 / span 5; }
+.sp-gal .g4 { grid-column: span 5; }
+.sp-gal .g3 img, .sp-gal .g4 img { aspect-ratio: 4 / 3; }
+.sp-note { margin-top: 1.4rem; color: var(--v-ink-soft); font-size: .86rem; max-width: 62ch; }
+
+/* ============ 6 · Как работаем и цена ============ */
+.sp-kak { background: linear-gradient(to bottom, var(--v-canvas), #0f1114 50%, var(--v-canvas)); }
+.sp-kak__grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(2rem, 5vw, 5rem); align-items: start; }
+.sp-kak__lead { margin-top: 1.15rem; color: var(--v-ink-soft); max-width: 46ch; }
+.sp-steps { counter-reset: step; list-style: none; padding: 0; margin: 2rem 0 0; display: grid; }
+.sp-steps li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .25rem 1.25rem; padding: 1.35rem 0; border-top: 1px solid var(--sp-line); }
+.sp-steps li::before { counter-increment: step; content: "0" counter(step); font-family: var(--v-font-display); font-weight: 600; font-size: .82rem; letter-spacing: .08em; color: var(--sp-amber); padding-top: .22em; }
+.sp-steps h3 { font-family: var(--v-font-display); font-weight: 600; font-size: clamp(1.12rem, 1rem + .45vw, 1.32rem); line-height: 1.22; letter-spacing: -.015em; }
+.sp-steps p { grid-column: 2; color: var(--v-ink-soft); font-size: .95rem; line-height: 1.58; max-width: 48ch; margin-top: .2rem; }
+.sp-price { position: sticky; top: 6.5rem; padding: clamp(1.5rem, 2.6vw, 2.2rem); border-radius: var(--v-radius); border: 1px solid rgba(245, 184, 46, .28); display: grid; gap: .9rem; box-shadow: 0 30px 70px rgb(0 0 0 / .38); overflow: hidden;
+  background: radial-gradient(120% 80% at 100% 0%, rgba(245, 184, 46, .17), transparent 56%), linear-gradient(var(--v-surface), var(--v-surface)); }
+.sp-price .sp-label { color: var(--sp-amber-2); }
+.sp-price h3 { font-family: var(--v-font-display); font-weight: 600; font-size: clamp(1.35rem, 1.1rem + .8vw, 1.75rem); line-height: 1.14; letter-spacing: -.02em; }
+.sp-price p { color: var(--v-ink-soft); font-size: .95rem; line-height: 1.58; }
+.sp-price__row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .85rem 0; border-top: 1px solid var(--sp-line); font-size: .92rem; color: var(--v-ink-soft); }
+.sp-price__row b { font-family: var(--v-font-display); font-weight: 500; font-size: .92rem; color: var(--sp-amber-2); text-align: right; }
+.sp-price .v-btn { justify-content: center; margin-top: .4rem; padding: 1em 1.5em; font-size: .98rem; }
+
+/* ============ 7 · Финальный вызов ============ */
+.sp-final { position: relative; overflow: hidden; padding-block: clamp(4rem, 9vw, 7.5rem); border-top: 1px solid var(--sp-line); text-align: center;
+  background: radial-gradient(90% 120% at 50% 112%, rgba(245, 184, 46, .24), transparent 58%), #0c0d0f; }
+.sp-final__inner { display: grid; gap: 1.1rem; justify-items: center; position: relative; z-index: 1; }
+.sp-final h2 { max-width: 16ch; }
+.sp-final p { color: var(--v-ink-soft); max-width: 48ch; }
+.sp-final__cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .9rem 1.7rem; margin-top: .5rem; }
+.sp-final__cta .v-btn { padding: 1.1em 2.2em; font-size: 1.05rem; }
+.sp-final__tel { color: var(--v-ink); font-weight: 700; font-size: 1.1rem; text-decoration: underline; text-decoration-color: rgba(245, 184, 46, .6); text-decoration-thickness: 2px; text-underline-offset: .22em; display: inline-flex; align-items: center; min-height: 44px; }
+@media (hover: hover) and (pointer: fine) { .sp-final__tel:hover, .sp-foot__col a:hover { color: var(--sp-amber-2); } }
+.sp-final__alt { font-size: .9rem; color: var(--v-ink-soft); }
+.sp-final__alt a { color: var(--sp-amber-2); }
+
+/* ============ Подвал и липкая кнопка ============ */
+.sp-foot { position: relative; border-top: 1px solid var(--sp-line); padding: clamp(2.5rem, 5vw, 4rem) 0 1.6rem; background: #0a0b0d; overflow: hidden; }
+.sp-foot__glow { position: absolute; left: 0; right: 0; bottom: -70%; height: 30rem; pointer-events: none; background: radial-gradient(closest-side, rgba(245, 184, 46, .12), transparent); }
+.sp-foot__grid { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 2rem; position: relative; }
+.sp-foot__brand p { margin-top: .9rem; color: var(--v-ink-soft); font-size: .9rem; max-width: 36ch; line-height: 1.55; }
+.sp-foot__col { display: grid; gap: .55rem; align-content: start; justify-items: start; font-size: .9rem; color: var(--v-ink-soft); }
+.sp-foot__title { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--sp-amber-2); font-weight: 700; margin-bottom: .2rem; }
+.sp-foot__col a { color: var(--v-ink); text-decoration: none; border-bottom: 1px solid transparent; transition: color .16s; }
+.sp-foot__col a.sp-foot__tel { font-weight: 700; font-size: 1.02rem; border-bottom-color: rgba(245, 184, 46, .5); }
+.sp-foot__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; margin-top: 2.4rem; padding-top: 1.2rem; border-top: 1px solid var(--sp-line); font-size: .8rem; color: var(--v-ink-soft); }
+.sp-sticky { display: none; }
+
+/* ============ Адаптив ============ */
+@media (max-width: 980px) {
+  .sp-head { grid-template-columns: 1fr; }
+  .sp-head p { justify-self: start; }
+  .sp-machines { grid-template-columns: 1fr; }
+  .sp-kak__grid { grid-template-columns: 1fr; }
+  .sp-price { position: static; }
+  .sp-foot__grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .sp-evak .sp-act__bg img { object-position: 68% 50%; }
+  .sp-evak .sp-act__shade { background: linear-gradient(to top, rgb(8 9 11 / .97) 0%, rgb(8 9 11 / .88) 44%, rgb(8 9 11 / .34) 72%, rgb(8 9 11 / .16) 100%); }
+  .sp-eksk .sp-act__bg img { object-position: 58% 50%; }
+  .sp-eksk .sp-act__shade { background: linear-gradient(to top, rgb(8 9 11 / .97) 0%, rgb(8 9 11 / .86) 44%, rgb(8 9 11 / .3) 72%, rgb(8 9 11 / .14) 100%); }
+  .sp-act__col { left: var(--v-gutter); right: var(--v-gutter); bottom: calc(5.2rem + env(safe-area-inset-bottom)); width: auto; }
+  .sp-act__copy { gap: .7rem; }
+  .sp-act__copy h2 { font-size: clamp(1.55rem, 1.15rem + 3vw, 2.2rem); max-width: 15ch; }
+  .sp-act__copy p { font-size: .93rem; line-height: 1.5; }
+  .sp-chips li { font-size: .8rem; padding: .45em .85em; }
+  .sp-act__aside { padding: 1.15rem 1.2rem; }
+  .sp-sticky { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 55; padding: .55rem var(--v-gutter) calc(.55rem + env(safe-area-inset-bottom)); background: linear-gradient(to top, rgb(12 13 15 / .97) 62%, rgb(12 13 15 / 0)); }
+  .sp-sticky .v-btn { width: 100%; justify-content: center; padding: .95em 1.2em; font-size: .98rem; gap: .55em; white-space: nowrap; }
+  .sp-foot { padding-bottom: calc(5.8rem + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 640px) {
+  .sp-gal figure { grid-column: 1 / -1 !important; }
+  .sp-gal img { aspect-ratio: 16 / 10 !important; }
+  .sp-foot__grid { grid-template-columns: 1fr; gap: 1.7rem; }
+  .sp-step, .sp-steps li { padding: 1.1rem 0; }
+  .sp-final__cta { gap: .7rem 1.2rem; }
+}
+.sp-kak__intro { display: grid; gap: .95rem; justify-items: start; }
+.sp-kak__intro h2 { max-width: 16ch; }
+.sp-kak__intro .sp-steps { width: 100%; }
+.sp-final .sp-label { color: var(--sp-amber-2); }
+</style>
+</head>
+<body>
+<div class="v-page">
+  <span data-v-progress></span>
+
+  <header class="sp-bar" id="bar">
+    <a class="sp-mark" href="#top" aria-label="{{компания}} - на главную">
+      <svg class="sp-mark__ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#f5b82e"/><path d="M9 22h14M11.5 22l1.8-7h5.4l1.8 7" fill="none" stroke="#141006" stroke-width="2.3" stroke-linejoin="round"/><circle cx="16" cy="11.2" r="3" fill="#141006"/><path d="M8.8 10.6 6.5 8.8M23.2 10.6l2.3-1.8M16 5.2V2.8" stroke="#141006" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>{{компания}}</span>
+    </a>
+    <nav class="sp-nav" aria-label="Разделы страницы">
+      <a href="#uslugi">Что делаем</a>
+      <a href="#evakuator">Эвакуатор</a>
+      <a href="#ekskavator">Экскаватор</a>
+      <a href="#raboty">Задачи</a>
+      <a href="#kak">Как работаем</a>
+    </nav>
+    <div class="sp-bar__right">
+      <a class="v-btn sp-bar__call" href="tel:{{телефон}}" aria-label="Позвонить по номеру {{телефон}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a13 13 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span>Позвонить</span>
+      </a>
+      <button class="sp-burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="sp-menu" id="mobile-menu">
+      <nav aria-label="Мобильное меню">
+        <a class="sp-menu__link" href="#uslugi">Что делаем</a>
+        <a class="sp-menu__link" href="#evakuator">Эвакуатор с манипулятором</a>
+        <a class="sp-menu__link" href="#ekskavator">Экскаватор-погрузчик</a>
+        <a class="sp-menu__link" href="#raboty">Задачи</a>
+        <a class="sp-menu__link" href="#kak">Как работаем</a>
+      </nav>
+      <a class="sp-menu__tel" href="tel:{{телефон}}">{{телефон}}</a>
+      <span class="sp-menu__hours">{{часы}}</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1 · ОБЛОЖКА -->
+    <section id="top" class="sp-hero" data-v-act="pin" data-v-span="1.8" aria-label="{{компания}} - эвакуатор с манипулятором и экскаватор-погрузчик">
+      <div data-v-stage>
+        <div class="v-layer sp-hero__back" data-v-parallax="-0.1">
+          <picture>
+            <source media="(max-width: 860px)" srcset="assets/hero-m.webp">
+            <img src="assets/hero.webp" alt="Эвакуатор с манипулятором ночью на мокром асфальте: на платформе закреплён автомобиль, стрела манипулятора поднята, горят янтарные проблесковые огни" width="1920" height="1080" fetchpriority="high">
+          </picture>
+        </div>
+        <div class="sp-hero__shade" aria-hidden="true"></div>
+        <div class="sp-hero__note" data-v-cue="0 0.72 0 0.12">
+          <span class="sp-beacon" aria-hidden="true"></span>
+          <span class="sp-label">Две машины · один звонок</span>
+          <strong>{{город}} и рядом</strong>
+          <span>Цену и время подачи скажем по телефону</span>
+        </div>
+        <div class="v-copy v-copy--lead sp-hero__copy" data-v-cue="0 1 0 0">
+          <span class="sp-label"><i class="sp-dot"></i>Эвакуатор с манипулятором · Экскаватор-погрузчик</span>
+          <h1 class="v-display v-display--xl" data-v-kinetic="lines">Эвакуатор и экскаватор в {{город}} - цена до выезда</h1>
+          <p class="v-lede">Поднимем машину из кювета, выкопаем траншею, расчистим участок. Позвоните - скажем цену и время подачи.</p>
+          <ul class="sp-hero__pluses" aria-label="Основные работы">
+            <li>Эвакуация авто после ДТП</li>
+            <li>Подъём из кювета и грязи</li>
+            <li>Траншеи, котлованы, планировка</li>
+            <li>Погрузка и вывоз мусора</li>
+          </ul>
+          <div class="sp-hero__cta">
+            <a class="v-btn" href="tel:{{телефон}}">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a13 13 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              Позвонить
+            </a>
+            <a class="sp-hero__tel" href="tel:{{телефон}}">{{телефон}}</a>
+          </div>
+        </div>
+        <div class="sp-hero__ask" data-v-cue="0.36 1 0.12 0" data-v-rise="18">
+          <strong>Не знаете, какая машина нужна?</strong>
+          <span>Опишите задачу по телефону - подскажем, что приедет, когда и сколько будет стоить.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 · ЧТО ДЕЛАЕМ: ДВЕ МАШИНЫ -->
+    <section id="uslugi" class="sp-sec" data-v-act="flow" data-v-drift="#101216">
+      <div class="v-wrap">
+        <div class="sp-head" data-v-in data-v-stagger="90">
+          <span class="sp-label"><i class="sp-dot"></i>Что делаем</span>
+          <h2 class="v-display v-display--md">Две машины закрывают почти все задачи на дороге и на участке</h2>
+          <p>Эвакуатор с манипулятором выручает, когда машина не едет сама или груз нужно поднять краном. Экскаватор-погрузчик работает там, где нужно копать, ровнять и грузить. Обе выезжают с оператором.</p>
+        </div>
+        <div class="sp-machines" data-v-in data-v-stagger="130">
+          <article class="sp-machine">
+            <figure class="sp-machine__fig">
+              <img src="assets/truck.webp" alt="Эвакуатор с манипулятором ночью поднимает автомобиль из придорожного кювета" width="1600" height="900" loading="lazy">
+              <span class="sp-machine__num">01 · Эвакуатор с манипулятором</span>
+            </figure>
+            <div class="sp-machine__body">
+              <h3>Эвакуатор с манипулятором</h3>
+              <p class="sp-machine__lead">Поднимает и перевозит то, что не погрузить руками: автомобили, мотоциклы, лодки, станки и стройматериалы.</p>
+              <ul class="sp-list">
+                <li><span><b>Эвакуация авто после ДТП и поломки</b> - отвезём в сервис, на стоянку или домой.</span></li>
+                <li><span><b>Подъём из кювета, с обочины, из грязи и снега</b> - стрела-манипулятор достанет там, где обычный эвакуатор не справится.</span></li>
+                <li><span><b>Перевозка техники и негабарита</b> - квадроциклы, мини-погрузчики, бытовки, блоки.</span></li>
+                <li><span><b>Погрузка и разгрузка тяжёлого</b> - поднимем краном то, что не поднять вручную.</span></li>
+              </ul>
+              <div class="sp-machine__price"><span>Стоимость поездки - назовём до выезда</span><b>{{цена}}</b></div>
+            </div>
+          </article>
+          <article class="sp-machine">
+            <figure class="sp-machine__fig">
+              <img src="assets/work.webp" alt="Экскаватор-погрузчик ночью стоит у свежевыкопанной траншеи на участке" width="1600" height="900" loading="lazy">
+              <span class="sp-machine__num">02 · Экскаватор-погрузчик</span>
+            </figure>
+            <div class="sp-machine__body">
+              <h3>Экскаватор-погрузчик</h3>
+              <p class="sp-machine__lead">Копает, ровняет, грузит и ломает. Приезжает с оператором - вам не нужно искать водителя и разбираться в технике.</p>
+              <ul class="sp-list">
+                <li><span><b>Траншеи и котлованы</b> - под фундамент, септик, водопровод, кабель и дренаж.</span></li>
+                <li><span><b>Планировка и расчистка участка</b> - уберём лишнее, выровняем грунт под газон, дорожку или стройку.</span></li>
+                <li><span><b>Погрузка грунта, песка, щебня и мусора</b> - сразу в самосвал, без лопат.</span></li>
+                <li><span><b>Демонтаж и вывоз</b> - старые постройки, заборы, бетонные полы.</span></li>
+              </ul>
+              <div class="sp-machine__price"><span>Стоимость работ - назовём до выезда</span><b>{{цена}}</b></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- 3 · ЭВАКУАТОР С МАНИПУЛЯТОРОМ -->
+    <section id="evakuator" class="sp-evak" data-v-act="pin" data-v-span="2.2" data-v-drift="#0a0c10" aria-label="Эвакуатор с манипулятором">
+      <div data-v-stage>
+        <div class="v-layer sp-act__bg" data-v-parallax="-0.08">
+          <img src="assets/truck.webp" alt="Эвакуатор с манипулятором ночью поднимает автомобиль из придорожного кювета" width="1600" height="900" loading="lazy">
+        </div>
+        <div class="sp-act__shade" aria-hidden="true"></div>
+        <div class="sp-act__col">
+          <div class="v-copy sp-act__copy" data-v-cue="0 0.46 0 0.1">
+            <span class="sp-label"><i class="sp-dot"></i>Эвакуатор с манипулятором</span>
+            <h2 class="v-display v-display--lg">Машина в кювете или не заводится?</h2>
+            <p>Позвоните и скажите, где вы и что случилось. Подъедем, поднимем стрелой-манипулятором и отвезём туда, куда нужно: в сервис, на стоянку или домой.</p>
+          </div>
+          <div class="sp-act__aside" data-v-cue="0.4 1 0.12 0" data-v-rise="20">
+            <h3>Чтобы мы быстрее выехали</h3>
+            <ul class="sp-steps-mini">
+              <li><span>Адрес или ориентир: трасса, километр, ближайший поворот.</span></li>
+              <li><span>Марка машины и что случилось: ДТП, заглохла, улетела в кювет.</span></li>
+              <li><span>Куда везти: в сервис, на стоянку или домой.</span></li>
+            </ul>
+            <span class="sp-act__hint">Стоимость - {{цена}}. Цену назовём по телефону до выезда.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 · ЭКСКАВАТОР-ПОГРУЗЧИК -->
+    <section id="ekskavator" class="sp-eksk" data-v-act="pin" data-v-span="2.2" data-v-drift="#0b0d0d" aria-label="Экскаватор-погрузчик с оператором">
+      <div data-v-stage>
+        <div class="v-layer sp-act__bg" data-v-parallax="-0.08">
+          <img src="assets/dig.webp" alt="Экскаватор-погрузчик ночью копает траншею на участке, ковш опущен в грунт" width="1600" height="900" loading="lazy">
+        </div>
+        <div class="sp-act__shade" aria-hidden="true"></div>
+        <div class="sp-act__col">
+          <div class="v-copy sp-act__copy" data-v-cue="0 0.46 0 0.1">
+            <span class="sp-label"><i class="sp-dot"></i>Экскаватор-погрузчик с оператором</span>
+            <h2 class="v-display v-display--lg">Участок: копаем, ровняем, грузим</h2>
+            <p>Траншея под воду или септик, котлован под фундамент, планировка двора, погрузка грунта и мусора. Оператор приезжает на машине - вы только показываете, где работать.</p>
+          </div>
+          <div class="sp-act__aside" data-v-cue="0.4 1 0.12 0" data-v-rise="20">
+            <h3>С чем приезжаем чаще всего</h3>
+            <ul class="sp-chips">
+              <li>Траншеи под коммуникации</li>
+              <li>Котлован под фундамент</li>
+              <li>Планировка участка</li>
+              <li>Погрузка в самосвал</li>
+              <li>Демонтаж построек</li>
+            </ul>
+            <span class="sp-act__hint">Объём работ и стоимость обсудим по телефону: {{цена}}.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 5 · ЗАДАЧИ В КАДРАХ -->
+    <section id="raboty" class="sp-sec" data-v-act="flow" data-v-drift="#0d0f12">
+      <div class="v-wrap">
+        <div class="sp-head" data-v-in data-v-stagger="90">
+          <span class="sp-label"><i class="sp-dot"></i>Задачи</span>
+          <h2 class="v-display v-display--md">Как выглядит работа ночью и на закате</h2>
+          <p>Подъём машины из кювета, траншея под коммуникации, погрузка грунта, подготовленный участок. Показываем, с какими задачами приезжаем.</p>
+        </div>
+        <div class="sp-gal" data-v-in data-v-stagger="110">
+          <figure class="g1">
+            <img src="assets/work.webp" alt="Экскаватор-погрузчик у выкопанной траншеи на участке вечером" width="1600" height="900" loading="lazy">
+            <figcaption>Траншея под коммуникации</figcaption>
+          </figure>
+          <figure class="g2">
+            <img src="assets/bucket.webp" alt="Крупный план: стальной ковш экскаватора врезается в тёмный влажный грунт" width="900" height="1200" loading="lazy">
+            <figcaption>Ковш в работе</figcaption>
+          </figure>
+          <figure class="g3">
+            <img src="assets/loading.webp" alt="Экскаватор-погрузчик грузит грунт в кузов самосвала ночью" width="1400" height="1050" loading="lazy">
+            <figcaption>Погрузка грунта в самосвал</figcaption>
+          </figure>
+          <figure class="g4">
+            <img src="assets/yard.webp" alt="Подготовленный и выровненный участок у дома вечером, вдали стоит экскаватор-погрузчик" width="1400" height="1050" loading="lazy">
+            <figcaption>Подготовленный участок</figcaption>
+          </figure>
+        </div>
+        <p class="sp-note" data-v-in>На кадрах - типовые задачи, с которыми приезжаем. Машина, сроки и цена под вашу задачу - по телефону.</p>
+      </div>
+    </section>
+
+    <!-- 6 · КАК РАБОТАЕМ И ЦЕНА -->
+    <section id="kak" class="sp-sec sp-kak" data-v-act="flow" data-v-drift="#0c0d0f">
+      <div class="v-wrap sp-kak__grid">
+        <div class="sp-kak__intro" data-v-in data-v-stagger="90">
+          <span class="sp-label"><i class="sp-dot"></i>Как работаем</span>
+          <h2 class="v-display v-display--md">Порядок простой: звонок - цена - выезд</h2>
+          <p class="sp-kak__lead">Без долгих согласований и непонятных расчётов. Всё, что нужно решить до выезда, решается по телефону.</p>
+          <ol class="sp-steps">
+            <li><h3>Звоните</h3><p>Расскажите, что случилось или что нужно сделать, и куда ехать. Если не знаете, какая машина подойдёт, - подскажем.</p></li>
+            <li><h3>Называем цену и время</h3><p>Скажем, какая техника приедет, когда будет на месте и сколько это стоит. Цену называем до выезда.</p></li>
+            <li><h3>Техника приезжает</h3><p>Эвакуатор с манипулятором или экскаватор-погрузчик с оператором. Вы показываете, что делать, дальше работает оператор.</p></li>
+            <li><h3>Работа и расчёт</h3><p>Сделали, убрали за собой, рассчитались. Стоимость - {{цена}}, назовём её до выезда.</p></li>
+          </ol>
+        </div>
+        <aside class="sp-price" data-v-in data-v-stagger="90" aria-label="Стоимость и связь">
+          <span class="sp-label"><i class="sp-dot"></i>Сколько стоит</span>
+          <h3>Цена зависит от задачи - и мы называем её до выезда</h3>
+          <p>На стоимость влияет расстояние, вес груза и объём работ. Скажите, что нужно сделать, - назовём цену и время подачи по телефону, до выезда.</p>
+          <div class="sp-price__row"><span>Стоимость</span><b>{{цена}}</b></div>
+          <div class="sp-price__row"><span>Когда звонить</span><b>{{часы}}</b></div>
+          <div class="sp-price__row"><span>Город и рядом</span><b>{{город}}</b></div>
+          <a class="v-btn" href="tel:{{телефон}}">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a13 13 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Позвонить · {{телефон}}
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 7 · ФИНАЛЬНЫЙ ВЫЗОВ -->
+    <section id="svyaz" class="sp-final" data-v-act="flow" data-v-drift="#0c0d0f" aria-label="Позвонить">
+      <div class="v-wrap sp-final__inner" data-v-in data-v-stagger="90">
+        <span class="sp-beacon" aria-hidden="true"></span>
+        <span class="sp-label">На связи · {{часы}}</span>
+        <h2 class="v-display v-display--lg">Один звонок - и техника выехала</h2>
+        <p>Скажите, что случилось и где вы. Подскажем, какая машина нужна, назовём цену и время подачи.</p>
+        <div class="sp-final__cta">
+          <a class="v-btn" href="tel:{{телефон}}">
+            <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a13 13 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Позвонить
+          </a>
+          <a class="sp-final__tel" href="tel:{{телефон}}">{{телефон}}</a>
+        </div>
+        <span class="sp-final__alt">Удобнее написать? <a href="{{ссылка-записи}}" target="_blank" rel="noopener">Оставьте сообщение</a> - перезвоним. {{город}} и рядом.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sp-foot" aria-label="Подвал сайта">
+    <div class="sp-foot__glow" aria-hidden="true"></div>
+    <div class="v-wrap sp-foot__grid">
+      <div class="sp-foot__brand">
+        <a class="sp-mark" href="#top" aria-label="{{компания}} - наверх">
+          <svg class="sp-mark__ico" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#f5b82e"/><path d="M9 22h14M11.5 22l1.8-7h5.4l1.8 7" fill="none" stroke="#141006" stroke-width="2.3" stroke-linejoin="round"/><circle cx="16" cy="11.2" r="3" fill="#141006"/><path d="M8.8 10.6 6.5 8.8M23.2 10.6l2.3-1.8M16 5.2V2.8" stroke="#141006" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>{{компания}}</span>
+        </a>
+        <p>Эвакуатор с манипулятором и экскаватор-погрузчик с оператором в {{город}} и рядом: машина на дороге, участок и стройка.</p>
+      </div>
+      <nav class="sp-foot__col" aria-label="Разделы сайта">
+        <span class="sp-foot__title">Разделы</span>
+        <a href="#uslugi">Что делаем</a>
+        <a href="#evakuator">Эвакуатор</a>
+        <a href="#ekskavator">Экскаватор-погрузчик</a>
+        <a href="#raboty">Задачи</a>
+        <a href="#kak">Как работаем</a>
+      </nav>
+      <div class="sp-foot__col">
+        <span class="sp-foot__title">Связаться</span>
+        <a class="sp-foot__tel" href="tel:{{телефон}}">{{телефон}}</a>
+        <span>{{адрес}}, {{город}}</span>
+        <span>{{часы}}</span>
+        <a href="{{ссылка-записи}}" target="_blank" rel="noopener">Написать сообщением</a>
+      </div>
+      <div class="sp-foot__col">
+        <span class="sp-foot__title">Документы</span>
+        <a href="policy.html">Политика обработки персональных данных</a>
+      </div>
+    </div>
+    <div class="v-wrap sp-foot__bottom">
+      <span>{{компания}} · {{город}}</span>
+      <span>{{юрлицо}} · ИНН {{ИНН}}</span>
+      <span>© {{компания}}</span>
+    </div>
+  </footer>
+
+  <div class="sp-sticky">
+    <a class="v-btn" href="tel:{{телефон}}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 4-2 1.4a13 13 0 0 0 6 6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <span>Позвонить · {{телефон}}</span>
+    </a>
+  </div>
+</div>
+
+<script src="vibe.js"></script>
+<script>
+  // На телефоне закреплённые сцены короче - обложка и две машинные сцены.
+  if (window.matchMedia('(max-width: 860px)').matches) {
+    var reduceSpan = { top: '1.3', evakuator: '1.5', ekskavator: '1.5' };
+    Object.keys(reduceSpan).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.setAttribute('data-v-span', reduceSpan[id]);
+    });
+  }
+  Vibe.mount(document.querySelector('.v-page'));
+
+  // Шапка: плотная подложка после прокрутки.
+  (function () {
+    var bar = document.getElementById('bar'), on = null;
+    function tick() { var s = window.scrollY > 40; if (s !== on) { on = s; bar.classList.toggle('is-scrolled', s); } }
+    window.addEventListener('scroll', tick, { passive: true }); tick();
+  })();
+
+  // Мобильное меню.
+  (function () {
+    var burger = document.getElementById('burger'), menu = document.getElementById('mobile-menu');
+    if (!burger || !menu) return;
+    function setOpen(open) {
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+      menu.classList.toggle('is-open', open);
+      document.documentElement.classList.toggle('sp-lock', open);
+    }
+    burger.addEventListener('click', function () { setOpen(!menu.classList.contains('is-open')); });
+    Array.prototype.forEach.call(menu.querySelectorAll('a'), function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.classList.contains('is-open')) { setOpen(false); burger.focus(); } });
+  })();
+</script>
+</body>
+</html>

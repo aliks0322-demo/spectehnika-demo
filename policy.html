@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика обработки персональных данных | {{компания}}</title>
+<meta name="description" content="Политика обработки персональных данных сайта {{компания}}: какие данные собираем, зачем, как храним и защищаем, права пользователя и контакты.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0c0d0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f5b82e'/%3E%3Cpath d='M9 22h14M11.5 22l1.8-7h5.4l1.8 7' fill='none' stroke='%23141006' stroke-width='2.3' stroke-linejoin='round'/%3E%3Ccircle cx='16' cy='11.2' r='3' fill='%23141006'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<style>
+:root {
+  --bg: #0c0d0f; --surface: #15171a; --ink: #f3eee4; --soft: #a8a299; --acc: #f5b82e; --acc-ink: #141006;
+  --line: rgba(243, 238, 228, .13);
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Manrope", "Segoe UI", system-ui, sans-serif; font-size: 17px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+.wrap { width: min(100% - 2 * clamp(1.25rem, 4vw, 4rem), 68rem); margin-inline: auto; }
+a { color: var(--acc); text-underline-offset: .18em; text-decoration-thickness: 1px; }
+a:hover { color: #ffd469; }
+:focus-visible { outline: 2px solid var(--acc); outline-offset: 3px; border-radius: 4px; }
+.top { position: sticky; top: 0; z-index: 5; background: rgba(12, 13, 15, .92); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.top__in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .8rem 0; }
+.brand { display: inline-flex; align-items: center; gap: .55em; color: var(--ink); text-decoration: none; font-family: "Unbounded", "Arial Black", sans-serif; font-weight: 600; font-size: .9rem; letter-spacing: .04em; text-transform: uppercase; }
+.brand svg { width: 2rem; height: 2rem; flex: none; }
+.back { color: var(--ink); text-decoration: none; font-size: .88rem; font-weight: 600; padding: .5em .9em; border: 1px solid rgba(243, 238, 228, .24); border-radius: 999px; white-space: nowrap; }
+.back:hover { color: var(--acc); border-color: var(--acc); }
+main { padding: clamp(2.2rem, 6vw, 4.5rem) 0 clamp(3rem, 7vw, 5.5rem); }
+.eyebrow { display: inline-flex; align-items: center; gap: .7em; margin: 0; color: #ffd469; font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.eyebrow::before { content: ""; width: .55em; height: .55em; border-radius: 50%; background: var(--acc); box-shadow: 0 0 12px rgba(245, 184, 46, .75); }
+h1 { margin: .8rem 0 0; font-family: "Unbounded", "Arial Black", sans-serif; font-weight: 600; font-size: clamp(1.75rem, 1.2rem + 2.6vw, 2.9rem); line-height: 1.1; letter-spacing: -.02em; max-width: 18ch; text-wrap: balance; }
+.lead { margin: 1.1rem 0 0; color: var(--soft); font-size: 1.04rem; max-width: 62ch; }
+.toc { margin: 1.8rem 0 0; padding: 1.1rem 1.3rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.toc__t { display: block; margin-bottom: .5rem; font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #ffd469; }
+.toc ol { margin: 0; padding-left: 1.3rem; columns: 2; column-gap: 2rem; font-size: .93rem; }
+.toc li { margin: .2rem 0; break-inside: avoid; }
+.toc a { color: var(--ink); text-decoration: none; }
+.toc a:hover { color: var(--acc); }
+section.doc { margin-top: 2.3rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+h2 { margin: 0; font-family: "Unbounded", "Arial Black", sans-serif; font-weight: 600; font-size: clamp(1.12rem, 1rem + .5vw, 1.35rem); line-height: 1.25; letter-spacing: -.015em; }
+.doc p, .doc li { color: #d7d1c6; font-size: .98rem; line-height: 1.68; }
+.doc p { margin: .75rem 0 0; max-width: 72ch; }
+.doc ul { margin: .6rem 0 0; padding: 0; list-style: none; display: grid; gap: .45rem; max-width: 72ch; }
+.doc ul li { position: relative; padding-left: 1.15rem; }
+.doc ul li::before { content: ""; position: absolute; left: 0; top: .68em; width: .38rem; height: .38rem; border-radius: 50%; background: var(--acc); }
+.doc b { color: var(--ink); font-weight: 700; }
+.doc a { word-break: break-word; }
+.note { margin-top: 2.4rem; padding: 1.1rem 1.3rem; border: 1px solid rgba(245, 184, 46, .3); border-radius: 16px; background: rgba(245, 184, 46, .06); font-size: .93rem; color: #d7d1c6; }
+footer { border-top: 1px solid var(--line); background: #0a0b0d; padding: 1.6rem 0; font-size: .84rem; color: var(--soft); }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; }
+.foot a { color: var(--ink); }
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .toc ol { columns: 1; }
+  .brand span { max-width: 58vw; overflow: hidden; text-overflow: ellipsis; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="index.html" aria-label="{{компания}} - на главную">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#f5b82e"/><path d="M9 22h14M11.5 22l1.8-7h5.4l1.8 7" fill="none" stroke="#141006" stroke-width="2.3" stroke-linejoin="round"/><circle cx="16" cy="11.2" r="3" fill="#141006"/><path d="M8.8 10.6 6.5 8.8M23.2 10.6l2.3-1.8M16 5.2V2.8" stroke="#141006" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>{{компания}}</span>
+    </a>
+    <a class="back" href="index.html">← На главную</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">Документы сайта</p>
+  <h1>Политика обработки персональных данных</h1>
+  <p class="lead">Настоящая политика рассказывает простым языком, какие данные посетителей сайта собирает {{компания}}, зачем они нужны, кому могут передаваться и как вы можете ими управлять. Политика подготовлена в соответствии с Федеральным законом от 27.07.2006 № 152-ФЗ «О персональных данных».</p>
+
+  <nav class="toc" aria-label="Содержание">
+    <span class="toc__t">Содержание</span>
+    <ol>
+      <li><a href="#operator">Оператор</a></li>
+      <li><a href="#data">Какие данные собираем</a></li>
+      <li><a href="#goals">Зачем собираем и на каком основании</a></li>
+      <li><a href="#transfer">Кому передаём</a></li>
+      <li><a href="#cookies">Cookies и аналитика</a></li>
+      <li><a href="#rights">Права пользователя</a></li>
+      <li><a href="#storage">Срок хранения и защита</a></li>
+      <li><a href="#changes">Изменение политики и контакты</a></li>
+    </ol>
+  </nav>
+
+  <section class="doc" id="operator">
+    <h2>1. Оператор персональных данных</h2>
+    <p>Сайт принадлежит и управляется оператором: <b>{{юрлицо}}</b>, ИНН <b>{{ИНН}}</b>, адрес: <b>{{адрес}}</b>.</p>
+    <p>Связаться с оператором по вопросам обработки персональных данных: телефон <a href="tel:{{телефон}}">{{телефон}}</a>, электронная почта <a href="mailto:{{почта}}">{{почта}}</a>.</p>
+  </section>
+
+  <section class="doc" id="data">
+    <h2>2. Какие данные собираем</h2>
+    <p>Мы собираем только те данные, которые вы оставляете сами, либо те, что автоматически передаёт браузер при посещении сайта.</p>
+    <ul>
+      <li><b>Данные обращения:</b> имя, номер телефона и текст сообщения, если вы звоните, пишете в мессенджер или оставляете заявку.</li>
+      <li><b>Технические данные:</b> IP-адрес, тип устройства и браузера, операционная система, источник перехода, страницы и время визита.</li>
+      <li><b>Cookies:</b> небольшие файлы, которые помогают сайту работать и считать статистику посещений.</li>
+    </ul>
+    <p>Мы не собираем специальные категории персональных данных и биометрию и не запрашиваем данные несовершеннолетних.</p>
+  </section>
+
+  <section class="doc" id="goals">
+    <h2>3. Зачем собираем и на каком основании</h2>
+    <p>Данные используются только для целей, связанных с работой сайта и ответом на ваше обращение:</p>
+    <ul>
+      <li>перезвонить вам, ответить на вопрос и согласовать выезд техники;</li>
+      <li>рассчитать стоимость и подготовить предложение;</li>
+      <li>исполнить договор и связаться с вами по его поводу;</li>
+      <li>улучшать сайт: понимать, какие страницы и разделы интересны посетителям.</li>
+    </ul>
+    <p>Правовые основания обработки - ваш запрос, выраженный в обращении или звонке, заключение и исполнение договора, а также согласие, которое вы даёте, оставляя заявку или продолжая пользоваться сайтом.</p>
+  </section>
+
+  <section class="doc" id="transfer">
+    <h2>4. Кому передаём данные</h2>
+    <p>Мы не продаём данные. Передать их можно только в ограниченных случаях:</p>
+    <ul>
+      <li>сервисам, которые помогают нам работать: хостинг, CRM, телефония, мессенджеры и почтовая рассылка - в объёме, нужном для ответа на обращение;</li>
+      <li>системам веб-аналитики и статистики для понимания посещаемости сайта;</li>
+      <li>государственным органам - по законному требованию.</li>
+    </ul>
+    <p>Системы, в которые передаются данные, размещаются на территории Российской Федерации или обрабатывают данные в соответствии с требованиями законодательства о персональных данных.</p>
+  </section>
+
+  <section class="doc" id="cookies">
+    <h2>5. Cookies и аналитика</h2>
+    <p>Cookies используются, чтобы запоминать ваши настройки, корректно показывать сайт и считать обезличенную статистику посещений с помощью сервисов веб-аналитики (например, Яндекс.Метрика). Эти данные не позволяют напрямую установить вашу личность.</p>
+    <p>Вы можете запретить или удалить cookies в настройках браузера. Часть сайта при этом может работать иначе.</p>
+  </section>
+
+  <section class="doc" id="rights">
+    <h2>6. Права пользователя</h2>
+    <p>В отношении своих персональных данных вы можете:</p>
+    <ul>
+      <li>узнать, какие данные о вас обрабатываются, и получить копию;</li>
+      <li>потребовать уточнить, исправить или удалить данные;</li>
+      <li>отозвать согласие на обработку - в любой момент;</li>
+      <li>потребовать прекратить их обработку, если основания для неё отпали;</li>
+      <li>обжаловать действия оператора в Роскомнадзоре или в суде.</li>
+    </ul>
+    <p>Для реализации любого из прав напишите на <a href="mailto:{{почта}}">{{почта}}</a> или позвоните по номеру <a href="tel:{{телефон}}">{{телефон}}</a>. Мы ответим в срок, установленный законом.</p>
+  </section>
+
+  <section class="doc" id="storage">
+    <h2>7. Срок хранения и защита</h2>
+    <p>Данные хранятся не дольше, чем нужно для целей, ради которых они собраны: данные обращений - до ответа и исполнения договора, статистика - в срок, который задаёт сервис аналитики. После этого данные удаляются или обезличиваются.</p>
+    <p>Мы применяем организационные и технические меры защиты: ограничиваем доступ к данным, используем защищённые каналы связи и сервисы с разумными мерами безопасности. При этом ни один способ передачи данных через интернет не даёт полной гарантии.</p>
+  </section>
+
+  <section class="doc" id="changes">
+    <h2>8. Изменение политики и контакты</h2>
+    <p>Мы можем обновлять эту политику. Новая редакция действует с момента публикации на этой странице. Продолжая пользоваться сайтом после изменений, вы принимаете новую редакцию.</p>
+    <p>Вопросы по обработке персональных данных: <b>{{юрлицо}}</b>, {{адрес}}, телефон <a href="tel:{{телефон}}">{{телефон}}</a>, почта <a href="mailto:{{почта}}">{{почта}}</a>.</p>
+  </section>
+
+  <p class="note">Сайт {{компания}} ({{город}}): эвакуатор с манипулятором и экскаватор-погрузчик с оператором. Эта страница открыта для всех посетителей и не индексируется поисковыми системами.</p>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© {{компания}} · {{город}}</span>
+    <span>{{юрлицо}} · ИНН {{ИНН}}</span>
+    <a href="index.html">На главную</a>
+  </div>
+</footer>
+</body>
+</html>
